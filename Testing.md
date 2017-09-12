@@ -26,3 +26,4 @@ Run
     java -cp sum-<RELEASE NUMBER>-SNAPSHOT.jar s2b.tst.sum.App
 
 Input 
+
