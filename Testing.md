@@ -21,11 +21,13 @@ Go to:
 
 and download the latest release.
 
-Run 
+# Run 
 
     java -cp sum-<RELEASE NUMBER>-SNAPSHOT.jar s2b.tst.sum.App
 
-Input 
+# Test Cases
+
+## Test Case 001
 
 | Action | Expected|
 | ------------- | ------------- |
