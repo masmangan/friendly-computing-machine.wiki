@@ -27,7 +27,7 @@ Run
 
 Input 
 
-| First Header  | Second Header |
+| Action | Result|
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Type '0' in field A | |
+| Type '0' in field B| |
