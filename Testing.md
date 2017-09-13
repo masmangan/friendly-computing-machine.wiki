@@ -42,3 +42,27 @@ and download the latest release.
 | Type '1' in field A | |
 | Type '0' in field B| A= 0,000000 B= 0,000000 SUM= 1,000000 |
 
+
+## Test Case 003
+
+| Action | Expected|
+| ------------- | ------------- |
+| Type '0,5' in field A | |
+| Type '0,5' in field B| A= 0,500000 B= 0,500000 SUM= 1,000000 |
+
+
+## Test Case 004
+
+| Action | Expected|
+| ------------- | ------------- |
+| Type '-10' in field A | |
+| Type '0' in field B| ERRO |
+
+
+## Test Case 005
+
+| Action | Expected|
+| ------------- | ------------- |
+| Type '0' in field A | |
+| Type '-10' in field B| ERRO |
+
